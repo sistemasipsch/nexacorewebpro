@@ -1,0 +1,1 @@
+import{d as s}from"./index-mrOAAJ7j.js";const o={getAll:async()=>(await s.get("/p-cargos")).data,getById:async e=>(await s.get(`/p-cargos/${e}`)).data.objeto,create:async e=>(await s.post("/p-cargos",e)).data,update:async(e,a)=>(await s.put(`/p-cargos/${e}`,a)).data,delete:async e=>(await s.delete(`/p-cargos/${e}`)).data};export{o as p};
