@@ -1,0 +1,9 @@
+# NexaCore
+
+> NexaCore es la plataforma interna de IPS Clinical House que integra la gestión de Sistemas y Compras en un solo lugar. El acceso requiere una cuenta corporativa.
+
+## Páginas públicas
+
+- [Iniciar sesión](https://nexacore.clinicalhouse.co/login): acceso de usuarios con su cuenta corporativa.
+- [Recuperar contraseña](https://nexacore.clinicalhouse.co/forgot-password): solicitud de una nueva clave.
+- [Información del sistema](https://nexacore.clinicalhouse.co/info-sistema): versión y datos generales de la plataforma.

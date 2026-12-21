@@ -10,6 +10,10 @@
   RewriteCond %{HTTPS} off
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+  # Archivos para robots y agentes que no existen: 404 real (no index.html)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(\.well-known/|.*\.(txt|json|xml)$) - [R=404,L]
+
   # Fallback para SPA (React/Vite)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d

@@ -1,0 +1,1 @@
+const r=e=>String(e??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().trim(),i=(e,o)=>{const t=r(e).split(/\s+/).filter(Boolean);if(!t.length)return!0;const n=o.map(r).join(" ");return t.every(a=>n.includes(a))};export{i as c};

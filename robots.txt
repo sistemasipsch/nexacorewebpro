@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /login
+Allow: /info-sistema
+Disallow: /
